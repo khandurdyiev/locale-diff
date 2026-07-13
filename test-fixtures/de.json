@@ -1,0 +1,9 @@
+{
+  "welcome": "Willkommen zurück!",
+  "buttons": {
+    "start": "Start"
+  },
+  "errors": {
+    "required": "Dieses Feld ist erforderlich"
+  }
+}

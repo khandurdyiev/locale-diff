@@ -1,0 +1,26 @@
+{
+  "name": "locale-lint",
+  "version": "0.1.0",
+  "description": "Catch missing keys and broken placeholders across your locale files, before your users do.",
+  "bin": {
+    "locale-lint": "./bin/locale-lint.js"
+  },
+  "main": "lib/lint.js",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "lib"
+  ],
+  "keywords": [
+    "i18n",
+    "l10n",
+    "localization",
+    "translation",
+    "lint",
+    "json"
+  ]
+}

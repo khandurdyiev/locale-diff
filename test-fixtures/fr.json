@@ -1,0 +1,10 @@
+{
+  "welcome": "Bon retour, {playerName}!",
+  "buttons": {
+    "start": "Démarrer",
+    "continue": "Continuer"
+  },
+  "errors": {
+    "required": "Ce champ est requis"
+  }
+}

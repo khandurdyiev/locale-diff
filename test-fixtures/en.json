@@ -1,0 +1,10 @@
+{
+  "welcome": "Welcome back, {playerName}!",
+  "buttons": {
+    "start": "Start",
+    "continue": "Continue"
+  },
+  "errors": {
+    "required": "This field is required"
+  }
+}
