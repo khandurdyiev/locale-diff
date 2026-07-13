@@ -5,7 +5,7 @@ Catch missing keys and broken placeholders across your locale files — before y
 ## Usage
 
 ```bash
-npx locale-diff ./locales
+npx @tiktaktiktak/locale-diff ./locales
 ```
 
 Compares every `.json` file in the directory against a base locale (prefers `en.json`, otherwise the first file alphabetically) and reports:
