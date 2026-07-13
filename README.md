@@ -1,11 +1,11 @@
-# locale-lint
+# locale-diff
 
 Catch missing keys and broken placeholders across your locale files — before your players or users do.
 
 ## Usage
 
 ```bash
-npx locale-lint ./locales
+npx locale-diff ./locales
 ```
 
 Compares every `.json` file in the directory against a base locale (prefers `en.json`, otherwise the first file alphabetically) and reports:
@@ -35,6 +35,10 @@ Found 2 issue(s) across your locale files.
 ## Scope
 
 v0 supports flat and nested JSON only. YAML/CSV/PO support may follow based on interest — open an issue if you need it.
+
+## Related
+
+Catches structural issues (missing keys, broken placeholders) — not translation quality itself. For AI translation that understands the context behind each string and verifies itself with back-translations, see [PolyContext](https://poly-context.com).
 
 ## License
 

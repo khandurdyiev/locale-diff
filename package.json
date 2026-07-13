@@ -1,11 +1,11 @@
 {
-  "name": "locale-lint",
+  "name": "locale-diff",
   "version": "0.1.0",
   "description": "Catch missing keys and broken placeholders across your locale files, before your users do.",
   "bin": {
-    "locale-lint": "./bin/locale-lint.js"
+    "locale-diff": "./bin/locale-diff.js"
   },
-  "main": "lib/lint.js",
+  "homepage": "https://poly-context.com",
   "type": "module",
   "license": "MIT",
   "engines": {
